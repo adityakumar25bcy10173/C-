@@ -1,0 +1,27 @@
+#include <stdio.h>
+#include <stdlib.h>
+int main()
+{
+
+    int *ptr;
+
+    ptr = malloc(5 * sizeof(int));
+
+    if (ptr == NULL)
+    {
+        return 1;
+    }
+
+    for (int i = 0; i < 5; i++)
+    {
+        ptr[i] = (i + 1) * 10;
+    }
+
+    for (int i = 0; i < 5; i++)
+    {
+        printf("%d ", ptr[i]);
+    }
+
+    free(ptr);
+    return 0;
+}
